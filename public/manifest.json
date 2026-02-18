@@ -1,0 +1,16 @@
+{
+  "name": "Avalo - Ayuda Social Programable",
+  "short_name": "Avalo",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a2744",
+  "theme_color": "#1a2744",
+  "description": "Distribución de asistencia social programable sobre Stellar",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
